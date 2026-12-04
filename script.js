@@ -183,17 +183,29 @@
 // document.write("<p>" + num + " x 10 = " + (num * 10) + "</p>");
 
 ////----------Q6
-let Celsius = 25;
-convert_Fahrenheit = (Celsius * 9 / 5) + 32;
-document.write(Celsius +" <sup>o</sup>C is "+ convert_Fahrenheit + " <sup>o</sup>F");
-let Fahrenheit = 70;
-convert_Celsius = (Fahrenheit - 32) * 5 / 9;
-document.write(Fahrenheit +" <sup>o</sup>F is "+ convert_Celsius + " <sup>o</sup>C");
+// let Celsius = 25;
+// convert_Fahrenheit = (Celsius * 9 / 5) + 32;
+// document.write(Celsius +" <sup>o</sup>C is "+ convert_Fahrenheit + " <sup>o</sup>F");
+// let Fahrenheit = 70;
+// convert_Celsius = (Fahrenheit - 32) * 5 / 9;
+// document.write(Fahrenheit +" <sup>o</sup>F is "+ convert_Celsius + " <sup>o</sup>C");
 
+////----------Q7
+// let Price_item1 = 650;
+// let Price_item2 = 100;
+// let Quantity_item1 = 3;
+// let Quantity_item2 = 7;
+// let Shipping_charges = 100;
+// let totalCost = (Price_item1*Quantity_item1) + (Price_item2*Quantity_item2) + Shipping_charges;
+// document.write(`<h1> Shopping Cart </h1> <p> Price of item 1 is ${Price_item1} <br>   Quantity of item 1 is ${Quantity_item1} <br>  Price of item 2 is ${Price_item2} <br>   Quantity of item 2 is ${Quantity_item2} <br> Shipping charges ${Shipping_charges}<p>Total cost of your order is ${totalCost}</p>`)
 
+////----------Q8
+// let totalMarks = 980;
+// let obtainedMarks = 804;
+// let percentage = (obtainedMarks/totalMarks)*100;
+// document.write(`<h1>Marks Sheet</h1> <p> Total marks: ${totalMarks} <br> Marks Obtained: ${obtainedMarks} <br> Percentage: ${percentage}</p>`)
 
-
-
+////----------Q9
 
 
 
