@@ -397,3 +397,524 @@
 //     alert("Invalid signal color! Please enter Red, Yellow, or Green.");
 // }
 
+////----------Q4
+// let fuel = +prompt("Enter remaining fuel in your car (in litres):");
+// if (fuel < 0.25) {
+//     alert("Please refill the fuel in your car");
+// }
+
+////----------Q5
+// Part a
+//var a = 4;
+//if (++a === 5) {
+//    alert("given condition for variable a is true");}
+// Part b
+// var b = 82;
+// if (b++ === 83) {
+//     alert("given condition for variable b is true");}
+// Part c
+// var c = 12;
+// if (c++ === 13) {
+//     alert("condition 1 is true");}
+// if (c === 13) {
+//     alert("condition 2 is true");}
+// if (++c < 14) {
+//     alert("condition 3 is true");}
+// if (c === 14) {
+//     alert("condition 4 is true");}
+// Part d
+// var materialCost = 20000;
+// var laborCost = 2000;
+// var totalCost = materialCost + laborCost;
+// if (totalCost === laborCost + materialCost) {
+//     alert("The cost equals");}
+// Part e
+// if (true) {
+//     alert("True");}
+// if (false) {
+//     alert("False");}
+// Part f
+// if ("car" < "cat") {
+//     alert("car is smaller than cat");}
+
+////----------Q6
+// 1. 
+// let sub1 = +prompt("Enter marks obtained in Subject 1:");
+// let sub2 = +prompt("Enter marks obtained in Subject 2:");
+// let sub3 = +prompt("Enter marks obtained in Subject 3:");
+// let totalMarks = +prompt("Enter Total Marks:");
+// 2. 
+// let marksObtained = sub1 + sub2 + sub3;
+// let percentage = (marksObtained / totalMarks) * 100;
+// 3. 
+// let grade, remarks;
+// if (percentage >= 80) {
+//     grade = "A-one";
+//     remarks = "Excellent";
+// } else if (percentage >= 70) {
+//     grade = "A";
+//     remarks = "Good";
+// } else if (percentage >= 60) {
+//     grade = "B";
+//     remarks = "You need to improve";
+// } else {
+//     grade = "Fail";
+//     remarks = "Sorry";
+// }
+// 4. 
+// document.write(`
+//     <h1>Marks Sheet</h1>
+//     <p>Total marks : ${totalMarks}</p>
+//     <p>Marks obtained : ${marksObtained}</p>
+//     <p>Percentage : ${percentage.toFixed(0)}%</p>
+//     <p>Grade : ${grade}</p>
+//     <p>Remarks : ${remarks}</p> `);
+
+////----------Q7
+// let secretNumber = 7;
+// let userGuess = +prompt("Guess the secret number (between 1 and 10):");
+// if (userGuess === secretNumber) {
+//     alert("Bingo! Correct answer");
+// } else if (userGuess + 1 === secretNumber) {
+//     alert("Close enough to the correct answer");
+// } else {
+//     alert("Wrong guess! Try again.");
+// }
+
+////----------Q8
+// let num = +prompt("Enter a number to check if it is divisible by 3:");
+// if (num % 3 === 0) {
+//     alert(num + " is divisible by 3");
+// } else {
+//     alert(num + " is not divisible by 3");
+// }
+
+////----------Q9
+// let num = +prompt("Enter a number to check if it is Even or Odd:");
+// if (num % 2 === 0) {
+//     alert(num + " is an Even number");
+// } else {
+//     alert(num + " is an Odd number"); }
+
+////----------Q10
+// let temp = +prompt("Enter the current temperature:");
+// if (temp > 40) {
+//     alert("It is too hot outside.");
+// } else if (temp > 30 && temp <= 40) {
+//     alert("The Weather today is Normal.");
+// } else if (temp > 20 && temp <= 30) {
+//     alert("Today’s Weather is cool.");
+// } else if (temp > 10 && temp <= 20) {
+//     alert("OMG! Today’s weather is so Cool.");
+// } else {
+//     alert("It is freezing cold outside!");
+// }
+
+////----------Q11
+// a. 
+// let num1 = +prompt("Enter first number:");
+// b. 
+// let num2 = +prompt("Enter second number:");
+// c. 
+// let operation = prompt("Enter operation (+, -, *, /, %):");
+// if (operation === "+") {
+//     alert(num1 + " + " + num2 + " = " + (num1 + num2));
+// } else if (operation === "-") {
+//     alert(num1 + " - " + num2 + " = " + (num1 - num2));
+// } else if (operation === "*") {
+//     alert(num1 + " * " + num2 + " = " + (num1 * num2));
+// } else if (operation === "/") {
+//     alert(num1 + " / " + num2 + " = " + (num1 / num2));
+// } else if (operation === "%") {
+//     alert(num1 + " % " + num2 + " = " + (num1 % num2));
+// } else {
+//     alert("Invalid operation! Please enter +, -, *, /, or %.");
+// }
+
+
+
+///////////////-----CHP 12 to 13  IF…ELSE & ELSE IF STATEMENT, TESTING SET OF CONDITIONS ----------------
+
+////----------Q1
+// let character = prompt("Enter a single character (number or letter):");
+// let code = character.charCodeAt(0);
+// if (code >= 48 && code <= 57) {
+//     alert("It is a Number.");
+// } else if (code >= 65 && code <= 90) {
+//     alert("It is an Uppercase Letter.");
+// } else if (code >= 97 && code <= 122) {
+//     alert("It is a Lowercase Letter.");
+// } else {
+//     alert("It is a special character or symbol.");
+// }
+
+////----------Q2
+// let num1 = +prompt("Enter first integer:");
+// let num2 = +prompt("Enter second integer:");
+// if (num1 > num2) {
+//     alert(num1 + " is larger.");
+// } else if (num2 > num1) {
+//     alert(num2 + " is larger.");
+// } else {
+//     alert("Both numbers are equal.");
+// }
+
+////----------Q3
+// let num = +prompt("Enter a number:");
+// if (num > 0) {
+//     alert("The number is Positive.");
+// } else if (num < 0) {
+//     alert("The number is Negative.");
+// } else {
+//     alert("The number is Zero.");
+// }
+
+////----------Q4
+// let char = prompt("Enter a single alphabet:").toLowerCase();
+// if (char === "a" || char === "e" || char === "i" || char === "o" || char === "u") {
+//     alert("True");
+// } else {
+//     alert("False");
+// }
+
+////----------Q5
+// let correctPassword = "mypassword123";
+// let userPassword = prompt("Enter your password:");
+// if (userPassword === "" || userPassword === null) {
+//     alert("Please enter your password");
+// } else if (userPassword === correctPassword) {
+//     alert("Correct! The password is right");
+// } else {
+//     alert("Incorrect password");
+// }
+
+////----------Q6
+// var greeting;
+// var hour = 13;
+// if (hour < 18) {
+//     greeting = "Good day";
+// } else {
+//     greeting = "Good evening";
+// }
+// alert(greeting);
+
+////----------Q7
+// let time = +prompt("Enter time:");
+// if (time >= 0 && time < 1200) {
+//     alert("Good morning!");
+// } else if (time >= 1200 && time < 1700) {
+//     alert("Good afternoon!");
+// } else if (time >= 1700 && time < 2100) {
+//     alert("Good evening!");
+// } else if (time >= 2100 && time <= 2359) {
+//     alert("Good night!");
+// } else {
+//     alert("Invalid time!");
+// }
+
+
+
+///////////////-----CHP 14 to 16  Arrays ////////----------------
+
+////----------Q1
+// let studentNames = [];
+
+////----------Q2
+// let studentNamesObj = new Array();
+
+////----------Q3
+// let stringsArray = ["Rida", "Fatima", "Ushna", "Saba"];
+
+////----------Q4
+// let numbersArray =[1,2,3,4,5];
+
+////----------Q5
+// let booleanArray = [true, false];
+
+////----------Q6
+// let mixedArray = ["Karachi", 100, true, 3.14];
+
+////----------Q7
+// let qualifications = ["SSC", "HSC", "BCS", "BS", "BCOM", "MS", "M. Phil.", "PhD"];
+// document.write(`
+//     <h3>Qualifications:</h3>
+//     <p>1) ${qualifications[0]}</p>
+//     <p>2) ${qualifications[1]}</p>
+//     <p>3) ${qualifications[2]}</p>
+//     <p>4) ${qualifications[3]}</p>
+//     <p>5) ${qualifications[4]}</p>
+//     <p>6) ${qualifications[5]}</p>
+//     <p>7) ${qualifications[6]}</p>
+//     <p>8) ${qualifications[7]}</p>
+// `);
+
+////----------Q8
+// let students = ["Michael", "John", "Tony"];
+// let scores =[320,230,480];
+// let totalMarks = 500;
+
+// document.write(`
+//     <p>Score of ${students[0]} is ${scores[0]}. Percentage: ${(scores[0] / totalMarks) * 100}%</p>
+//     <p>Score of ${students[1]} is ${scores[1]}. Percentage: ${(scores[1] / totalMarks) * 100}%</p>
+//     <p>Score of ${students[2]} is ${scores[2]}. Percentage: ${(scores[2] / totalMarks) * 100}%</p>
+// `);
+
+////----------Q9
+// let colors = ["Red", "Green", "Blue"];
+// document.write(`<p><b>Initial Colors:</b> ${colors}</p>`);
+
+// a. Add color to the beginning
+// let colorStart = prompt("Enter a color to add to the beginning:");
+// colors.unshift(colorStart);
+// document.write(`<p><b>a. After adding to beginning:</b> ${colors}</p>`);
+
+// b. Add color to the end 
+// let colorEnd = prompt("Enter a color to add to the end:");
+// colors.push(colorEnd);
+// document.write(`<p><b>b. After adding to end:</b> ${colors}</p>`);
+
+// c. Add two more colors to the beginning 
+// colors.unshift("Purple", "Orange");
+// document.write(`<p><b> After adding two more colors to beginning:</b> ${colors}</p>`);
+
+// d. Delete the first color 
+// colors.shift();
+// document.write(`<p><b> After deleting first color:</b> ${colors}</p>`);
+
+// e. Delete the last color
+// colors.pop();
+// document.write(`<p><b> After deleting last color:</b> ${colors}</p>`);
+
+// f. Add color at user-defined index
+// let addIndex = +prompt("At which index do you want to add a color?");
+// let addColorName = prompt("Enter the color name to add:");
+// colors.splice(addIndex, 0, addColorName);
+// document.write(`<p><b>f. After adding color at index ${addIndex}:</b> ${colors}</p>`);
+
+// g. Delete colors from user-defined index
+// let delIndex = +prompt("At which index do you want to delete color(s)?");
+// let delCount = +prompt("How many colors do you want to delete?");
+// colors.splice(delIndex, delCount);
+// document.write(`<p><b>g. After deleting ${delCount} color(s) from index ${delIndex}:</b> ${colors}</p>`);
+
+////----------Q10
+// let studentScores =[320,230,480,120];
+// document.write(`<p>Scores of Students : ${studentScores}</p>`);
+// studentScores.sort(function(a, b) {
+//     return a - b;
+// });
+// document.write(`<p>Ordered Scores of Students : ${studentScores}</p>`);
+
+////----------Q11
+// let cities = ["Karachi", "Lahore", "Islamabad", "Quetta", "Peshawar"];
+// let selectedCities = cities.slice(2, 5);
+// document.write(`
+//     <p><b>Cities list:</b><br>${cities}</p>
+//     <p><b>Selected cities list:</b><br>${selectedCities}</p>
+// `);
+
+////----------Q12
+// var arr = ["This ", " is ", " my ", " cat"];
+// var joinedString = arr.join("");
+// document.write(`
+//     <p><b>Array:</b><br>${arr}</p>
+//     <p><b>String:</b><br>${joinedString}</p>
+// `);
+
+////----------Q13
+// 1.
+// let devices = [];
+// 2.
+// devices.push("keyboard");
+// devices.push("mouse");
+// devices.push("printer");
+// devices.push("monitor");
+// document.write(`<p><b>Devices:</b><br>${devices}</p>`);
+// 3. 
+// document.write(`
+//     <p>Out:<br>${devices.shift()}</p>
+//     <p>Out:<br>${devices.shift()}</p>
+//     <p>Out:<br>${devices.shift()}</p>
+//     <p>Out:<br>${devices.shift()}</p>
+// `);
+
+////----------Q14
+// 1.
+// let devices = [];
+// 2. 
+// devices.push("keyboard");
+// devices.push("mouse");
+// devices.push("printer");
+// devices.push("monitor");
+// document.write(`<p><b>Devices:</b><br>${devices}</p>`);
+// 3.
+// document.write(`
+//     <p>Out:<br>${devices.pop()}</p>
+//     <p>Out:<br>${devices.pop()}</p>
+//     <p>Out:<br>${devices.pop()}</p>
+//     <p>Out:<br>${devices.pop()}</p>
+// `);
+
+////----------Q15
+// let manufacturers = ["Apple", "Samsung", "Motorola", "Nokia", "Sony", "Haier"];
+// document.write(`
+//    <h1>Choose your Phone Brand:</h1>
+//     <select>
+//         <option>${manufacturers[0]}</option>
+//         <option>${manufacturers[1]}</option>
+//         <option>${manufacturers[2]}</option>
+//         <option>${manufacturers[3]}</option>
+//         <option>${manufacturers[4]}</option>
+//         <option>${manufacturers[5]}</option>
+//     </select>
+// `);
+
+
+
+///////////////-----CHP 14 to 16  Arrays And Loop ////////----------------
+////----------Q1
+let multiArray = [[], [], []];
+
+////----------Q2
+// let matrix = [
+//     [ 0, 1, 2, 3 ],
+//     [ 1, 0, 1, 2 ],
+//     [ 2, 1, 0, 1 ]
+// ];
+// for (let i = 0; i < matrix.length; i++) {
+//     document.write(`<p>${matrix[i].join(" ")}</p>`);
+// }
+
+////----------Q3
+// for (let i = 1; i <= 10; i++) {
+//     document.write(`<p>${i}</p>`);
+// }
+
+////----------Q4
+// let tableNum = +prompt("Enter a number to show its multiplication table:");
+// let tableLength = +prompt("Enter length multiplication table:");
+// document.write(`<h3>Multiplication table of ${tableNum}</h3>`);
+// for (let i = 1; i <= tableLength; i++) {
+//     document.write(`<p>${tableNum} x ${i} = ${tableNum * i}</p>`);
+// }
+
+////----------Q5
+// let fruits = ["apple", "banana", "mango", "orange", "strawberry"];
+// for (let i = 0; i < fruits.length; i++) {
+//     document.write(`<p>${fruits[i]}</p> `);
+// }
+// for (let i = 0; i < fruits.length; i++) {
+//     document.write(`<p>Element at index ${i} is ${fruits[i]}</p>`);
+// }
+
+////----------Q6
+// a. Counting: 1 to 15
+// document.write("<h3>Counting:</h3>");
+// for (let i = 1; i <= 15; i++) {
+//     document.write(i + ", ");
+// }
+
+// b. Reverse counting: 10 to 1
+// document.write("<h3>Reverse counting:</h3>");
+// for (let i = 10; i >= 1; i--) {
+//     document.write(i + ", ");
+// }
+
+// c. Even: 0 to 20
+// document.write("<h3>Even:</h3>");
+// for (let i = 0; i <= 20; i += 2) {
+//     document.write(i + ", ");
+// }
+
+// d. Odd: 1 to 19
+// document.write("<h3>Odd:</h3>");
+// for (let i = 1; i <= 19; i += 2) {
+//     document.write(i + ", ");
+// }
+
+// e. Series: 2k to 20k
+// document.write("<h3>Series:</h3>");
+// for (let i = 2; i <= 20; i += 2) {
+//     document.write(i + "k, ");
+// }
+
+////----------Q7
+// let items = ["cake", "apple pie", "cookie", "chips", "patties"];
+// let userSearch = prompt("Welcome to ABC Bakery. What do you want to order?").toLowerCase();
+// let isFound = false;
+
+// for (let i = 0; i < items.length; i++) {
+//     if (items[i] === userSearch) {
+//         alert(`${userSearch} is available at index ${i} in our bakery.`);
+//         isFound = true;
+//         break;
+//     }
+// }
+
+// if (!isFound) {
+//     alert(`We are sorry. ${userSearch} is not available in our bakery.`);
+// }
+
+////----------Q8
+// let Array = [ 24, 53, 78, 91, 12 ];
+// let largest = Array[0];
+
+// for (let i = 1; i < Array.length; i++) {
+//     if (Array[i] > largest) {
+//         largest = Array[i];
+//     }
+// }
+
+// document.write(`<p>Array items: ${Array}</p>`);
+// document.write(`<p>The largest number is ${largest}</p>`);
+
+////----------Q9
+// let Array = [ 24, 53, 78, 91, 12 ];
+// let smallest = Array[0];
+
+// for (let i = 1; i < Array.length; i++) {
+//     if (Array[i] < smallest) {
+//         smallest = Array[i];
+//     }
+// }
+
+// document.write(`<p>Array items: ${Array}</p>`);
+// document.write(`<p>The smallest number is ${smallest}</p>`);
+
+////----------Q10
+// for (let i = 5; i <= 100; i += 5) {
+//     document.write(i + ", ");
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
